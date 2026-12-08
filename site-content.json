@@ -1,0 +1,226 @@
+{
+  "version": 1,
+  "theme": {
+    "background": "#080916",
+    "text": "#e5e9ed",
+    "muted": "#8895a3",
+    "accent": "#ffffff"
+  },
+  "palette": {
+    "starCool": "#f74040",
+    "starHottest": "#2c7fed",
+    "starWarm": "#f3c649",
+    "starHot": "#83bfec"
+  },
+  "colorOverrides": {
+    "editable.template.intro.copy|": {
+      "target": {
+        "scope": "editable.template.intro.copy",
+        "path": "",
+        "label": "intro copy text box",
+        "kind": "html"
+      },
+      "color": "#e5e9ed"
+    },
+    "distance.bar.4|": {
+      "target": {
+        "scope": "distance.bar.4",
+        "path": "",
+        "label": "Distance bar 5",
+        "kind": "svg"
+      },
+      "fill": "#ffffff"
+    }
+  },
+  "boxOverrides": {
+    "chapter.intro|>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2)": {
+      "target": {
+        "scope": "chapter.intro",
+        "path": ">div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(2)",
+        "label": "Twinkle Twinkle Little StarWe generally hear that the universe is a vast sp",
+        "kind": "html"
+      },
+      "width": 793,
+      "widthUnit": "px"
+    },
+    "plot.abundances|": {
+      "target": {
+        "scope": "plot.abundances",
+        "path": "",
+        "label": "Abundance plot matrix",
+        "kind": "html"
+      },
+      "height": 629
+    }
+  },
+  "hiddenElements": {
+    "annotation.hr-magnitude|": {
+      "scope": "annotation.hr-magnitude",
+      "path": "",
+      "label": "H-R magnitude note",
+      "kind": "html"
+    },
+    "abundance.selector|>p:nth-of-type(3)>a:nth-of-type(1)": {
+      "scope": "abundance.selector",
+      "path": ">p:nth-of-type(3)>a:nth-of-type(1)",
+      "label": "Temperature trend caveats",
+      "kind": "html"
+    },
+    "annotation.sky-projection|": {
+      "scope": "annotation.sky-projection",
+      "path": "",
+      "label": "Sky projection note",
+      "kind": "html"
+    },
+    "chapter.sky|>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>span:nth-of-type(2)": {
+      "scope": "chapter.sky",
+      "path": ">div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>span:nth-of-type(2)",
+      "label": "SIZE · GAIA RADIUS",
+      "kind": "html"
+    },
+    "chapter.brightness|>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>span:nth-of-type(2)": {
+      "scope": "chapter.brightness",
+      "path": ">div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>span:nth-of-type(2)",
+      "label": "SIZE · GAIA RADIUS",
+      "kind": "html"
+    }
+  },
+  "elements": {
+    "template.intro.title": {
+      "text": "Twinkle Twinkle Little Star",
+      "formatting": [
+        {
+          "start": 16,
+          "end": 22,
+          "type": "strikethrough"
+        }
+      ]
+    },
+    "global.brand": {
+      "text": "",
+      "hidden": true
+    },
+    "template.intro.copy": {
+      "text": "For all of us, we can only see stars as twinkle little white dots on the vast night sky. Yet, hidden behind those little dots are some of the most bizarre and extreme objects in existence.",
+      "formatting": []
+    },
+    "intro.eyebrow": {
+      "hidden": true
+    },
+    "intro.title": {
+      "hidden": true
+    },
+    "intro.aside": {
+      "hidden": true
+    },
+    "intro.hint": {
+      "hidden": false
+    },
+    "intro.action": {
+      "hidden": false
+    },
+    "template.sky.copy": {
+      "text": "To explore the hidden side of the stars, we will use the SDSS DR20 dataset, which contains various spectral data for celestial objects within our neighbor of galaxies. The sky map above shows positions and relative size of the stars in the dataset on the sky. Red represents stars with lowest temperature, and blue represents stars with highest temperature. At a glance, we can see that the majority of stars in this dataset have medium to low temperature and are on the smaller sizes.",
+      "formatting": []
+    },
+    "caption.sky": {
+      "text": "",
+      "formatting": [],
+      "hidden": true
+    },
+    "template.brightness.copy": {
+      "text": "When plotting temperature vs. brightness, we see that most stars are concentrated in the region of medium brightness and cooler temperature, and these stars are also small-medium in sizes. The Sun is the brightest and hottest object most of us know, yet on an astronomical scale, it is just an average star.\n\nSubstituting the hottest star in the chart in place of the Sun, and a 70°F day will become 280°F. Water boils at 212°F, so all surface water on Earth will evaporate. Conversely, substituting in the coolest star would turn that 70°F day into 49°F, which might still be inhabitable.",
+      "formatting": [],
+      "boxPosition": "center"
+    },
+    "template.spectra.copy": {
+      "text": "PLACEHOLDER",
+      "formatting": [],
+      "boxPosition": "center"
+    },
+    "template.distance.copy": {
+      "text": "PLACEHOLDER",
+      "formatting": []
+    },
+    "template.brightness.bright-cool": {
+      "formatting": [],
+      "fontSize": 12,
+      "align": "left"
+    },
+    "template.brightness.faint-cool": {
+      "formatting": [],
+      "fontSize": 12,
+      "align": "left"
+    },
+    "template.brightness.faint-hot": {
+      "width": 150,
+      "widthUnit": "px",
+      "formatting": [],
+      "fontSize": 12,
+      "align": "right"
+    },
+    "template.brightness.bright-hot": {
+      "formatting": [],
+      "fontSize": 12,
+      "align": "right"
+    },
+    "template.age.copy": {
+      "text": "For us, a 100 years is a fairly long life already, but stars count their ages in the billions of years. \n\nThe Sun is a relatively young star compared to other stars in this dataset. Yet, if we map the Sun's 4.6 billion-year life onto a 24-hour day, the ~6000 years of recorded human civilization only represent the last 0.11 seconds. Comparing vs. some older stars at 12 billion years old would  make human timeline seems even more infinitesimal.",
+      "formatting": []
+    },
+    "template.evolution.sun-like": {
+      "text": "Stars also can go through different paths in life. Some will dwindle like a dimming lightbulb while others can go out in a spectacular explosion called a supernova. \n\nBy looking a star's initial mass and its different parameters like temperature, size, magnitude, surface gravity, etc., we can predict how that star will progress in life.\n\nUsing a human's lifespan as reference, a star like the Sun is currently in its 30s, burning its fuel steadily everyday. In the future, it will become a giant and then fizzle out into a white dwarf.",
+      "formatting": []
+    },
+    "template.evolution.massive": {
+      "text": "Massive stars more than 8 times the mass of the Sun will have much more violent endings. \n\nA star can be thought of like a balloon: fusing elements release energy like blowing air into a balloon to keep it expanded. For stars like the Sun, the air supply gradually stops, and the balloon deflates.\n\nBut for massive stars, once they start fusing iron for fuel, the stars rapidly collapse on itself. Similar to compressing a balloon very quickly would pop it, a star collapsing on itself will trigger a massive explosion ",
+      "formatting": []
+    },
+    "template.evolution.very-massive": {
+      "text": "Stars also can go through different paths in life. Some will dwindle like a dimming lightbulb while others can go out in a spectacular explosion called a supernova. \n\nBy looking a star's initial mass and its different parameters like temperature, size, magnitude, surface gravity, etc., we can predict how that star will progress in life.\n\nUsing a human's lifespan as reference, a star like the Sun is currently in its 30s, burning its fuel steadily everyday. In the future, it will become a giant and then fizzle out into a white dwarf.",
+      "formatting": []
+    }
+  },
+  "sections": {
+    "intro": [],
+    "sky": [],
+    "hr": [
+      {
+        "id": "block-bd3a4d35-82f7-4ead-87c7-a0838b5316c6",
+        "type": "paragraph",
+        "text": "Write your story here."
+      }
+    ],
+    "about": [],
+    "distance": [],
+    "brightness": [],
+    "age": [],
+    "evolution": [],
+    "rotation": [],
+    "spectra": [],
+    "abundances": [
+      {
+        "width": 638,
+        "widthUnit": "px",
+        "height": 149,
+        "id": "block-b30f8ed5-a136-432f-ba1f-f508a453aba9",
+        "type": "paragraph",
+        "text": "PLACEHOLDER",
+        "formatting": []
+      }
+    ],
+    "expansion": [],
+    "explore": []
+  },
+  "pages": [],
+  "pageOrder": [
+    "intro",
+    "sky",
+    "brightness",
+    "age",
+    "evolution",
+    "abundances",
+    "distance",
+    "explore"
+  ]
+}
