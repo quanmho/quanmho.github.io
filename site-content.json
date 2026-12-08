@@ -129,7 +129,9 @@
       "hidden": true
     },
     "template.brightness.copy": {
-      "text": "When plotting temperature vs. brightness, we see that most stars are concentrated in the region of medium brightness and cooler temperature, and these stars are also small-medium in sizes. The Sun is the brightest and hottest object most of us know, yet on an astronomical scale, it is just an average star.\n\nSubstituting the hottest star in the chart in place of the Sun, and a 70°F day will become 280°F. Water boils at 212°F, so all surface water on Earth will evaporate. Conversely, substituting in the coolest star would turn that 70°F day into 49°F, which might still be inhabitable.",
+      "width": 871,
+      "widthUnit": "px",
+      "text": "When plotting temperature vs. brightness, we see that most stars are concentrated in the region of medium brightness and cooler temperature, and these stars are also small-medium in sizes. We also see that stars generally get brighter as their temperature increases. The Sun is the brightest and hottest object most of us know, yet on an astronomical scale, it is just an average star.\n\nImagine a 21°C (70°F) day. If we put in the hottest star to replace the Sun, it would cause a jump to 138°C (280°F) which would be well past water’s boiling point of 100°C (212°F). Conversely, a drop to 9°C (49°F) would feel like a brisk morning.\n\nNow imagine replacing the Sun with the brightest star in the default chart. In Earth’s current orbit, we would receive about 840 times as much light. To get back to the Sun’s level in that band, Earth would have to move about 29 times farther out, roughly to Neptune’s orbit. With the faintest star, Earth would have to move inward to about 1% of its current distance from the Sun.",
       "formatting": [],
       "boxPosition": "center"
     },
@@ -139,7 +141,9 @@
       "boxPosition": "center"
     },
     "template.distance.copy": {
-      "text": "PLACEHOLDER",
+      "width": 779,
+      "widthUnit": "px",
+      "text": "Lastly, we can plot the star's distance from Earth along with its position on the sky, which gives us a 3D map of where the stars are located relative to Earth. We see that most of the stars lie a plane. This is because this dataset is capturing stars in the galactic disk of the Milky Way, and this plane is that disk.\n\nAnother aspect to look at is the range of distance. Even the closest star would still take 103 years to reach at the speed of light while the farthest star would take over 27 thousand years. ",
       "formatting": []
     },
     "template.brightness.bright-cool": {
@@ -169,15 +173,37 @@
       "formatting": []
     },
     "template.evolution.sun-like": {
+      "width": 1077,
+      "widthUnit": "px",
       "text": "Stars also can go through different paths in life. Some will dwindle like a dimming lightbulb while others can go out in a spectacular explosion called a supernova. \n\nBy looking a star's initial mass and its different parameters like temperature, size, magnitude, surface gravity, etc., we can predict how that star will progress in life.\n\nUsing a human's lifespan as reference, a star like the Sun is currently in its 30s, burning its fuel steadily everyday. In the future, it will become a giant and then fizzle out into a white dwarf.",
-      "formatting": []
+      "formatting": [],
+      "boxPosition": "center"
     },
     "template.evolution.massive": {
-      "text": "Massive stars more than 8 times the mass of the Sun will have much more violent endings. \n\nA star can be thought of like a balloon: fusing elements release energy like blowing air into a balloon to keep it expanded. For stars like the Sun, the air supply gradually stops, and the balloon deflates.\n\nBut for massive stars, once they start fusing iron for fuel, the stars rapidly collapse on itself. Similar to compressing a balloon very quickly would pop it, a star collapsing on itself will trigger a massive explosion ",
-      "formatting": []
+      "width": 1077,
+      "widthUnit": "px",
+      "text": "Massive stars more than 8 times the mass of the Sun will have much more violent endings. \n\nA star can be thought of like a balloon: fusing elements release energy like blowing air into a balloon to keep it expanded. For stars like the Sun, the air supply gradually stops, and the balloon deflates.\n\nBut for massive stars, once they start fusing iron for fuel, the stars rapidly collapse on itself. Similar to compressing a balloon very quickly would pop it, a star collapsing on itself will trigger a supernova - a massive explosion equals to 80 quintillion (8 × 10¹⁹) years worth of solar energy.\n\nIn this dataset of stars near the Earth, we see that there is no stars near us in that explosive evolution track.",
+      "formatting": [],
+      "boxPosition": "center"
     },
     "template.evolution.very-massive": {
       "text": "Stars also can go through different paths in life. Some will dwindle like a dimming lightbulb while others can go out in a spectacular explosion called a supernova. \n\nBy looking a star's initial mass and its different parameters like temperature, size, magnitude, surface gravity, etc., we can predict how that star will progress in life.\n\nUsing a human's lifespan as reference, a star like the Sun is currently in its 30s, burning its fuel steadily everyday. In the future, it will become a giant and then fizzle out into a white dwarf.",
+      "formatting": []
+    },
+    "heading.evolution.sun-like": {
+      "text": "Evolution · Stars similar to the Sun",
+      "formatting": []
+    },
+    "subheading.evolution.sun-like": {
+      "text": "Sun-like",
+      "formatting": []
+    },
+    "subheading.evolution.massive": {
+      "text": "More Massive",
+      "formatting": []
+    },
+    "heading.evolution.massive": {
+      "text": "Evolution · Stars more than 8x the Sun's mass",
       "formatting": []
     }
   },
@@ -222,5 +248,6 @@
     "abundances",
     "distance",
     "explore"
-  ]
+  ],
+  "hideAbundances": true
 }
