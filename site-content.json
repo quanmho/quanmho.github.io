@@ -278,7 +278,7 @@
           "widthUnit": "px",
           "id": "block-conclusion-text",
           "type": "paragraph",
-          "text": "This dataset was only a very small glimpse of what the universe has to offer. In fact, in this recently released photo of the Orion Nebula, the stars explored in this dataset are just a few hundred pixels among over 3 billion pixels captured in the photo. Even this photo is only a small patch of the night sky. \n\nWith stars of all sizes, brightness, temperatures, stars that have lasted for billions of years, stars that are many thousands of light-years away, it would be incredibly scary if we are alone in all this space.",
+          "text": "This dataset was only a very small glimpse of what the universe has to offer. In fact, in this recently released photo of the Orion Nebula, the stars explored in this dataset are just a few hundred pixels among over 3 billion pixels captured in the photo. Even this photo is only a small patch of the night sky. \n\nWith stars of all sizes, brightness, temperatures, stars that have lasted for billions of years, and stars that are many thousands of light-years away, it would be incredibly scary if we are all alone in this universe.",
           "formatting": [],
           "boxPosition": "center"
         }
