@@ -83,6 +83,24 @@
       "path": ">div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>span:nth-of-type(2)",
       "label": "SIZE · GAIA RADIUS",
       "kind": "html"
+    },
+    "chapter.distance|>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(3)>div:nth-of-type(1)>aside:nth-of-type(1)>small:nth-of-type(1)": {
+      "scope": "chapter.distance",
+      "path": ">div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(3)>div:nth-of-type(1)>aside:nth-of-type(1)>small:nth-of-type(1)",
+      "label": "Constant-speed comparison; acceleration and relativity omitted.",
+      "kind": "html"
+    },
+    "chapter.distance|>div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(2)>small:nth-of-type(1)": {
+      "scope": "chapter.distance",
+      "path": ">div:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(3)>div:nth-of-type(1)>div:nth-of-type(2)>small:nth-of-type(1)",
+      "label": "387 distance estimates · 213 unavailable · inverse parallax",
+      "kind": "html"
+    },
+    "heading.explore|>span:nth-of-type(1)": {
+      "scope": "heading.explore",
+      "path": ">span:nth-of-type(1)",
+      "label": "600 real stars",
+      "kind": "html"
     }
   },
   "elements": {
@@ -120,7 +138,9 @@
       "hidden": false
     },
     "template.sky.copy": {
-      "text": "To explore the hidden side of the stars, we will use the SDSS DR20 dataset, which contains various spectral data for celestial objects within our neighbor of galaxies. The sky map above shows positions and relative size of the stars in the dataset on the sky. Red represents stars with lowest temperature, and blue represents stars with highest temperature. At a glance, we can see that the majority of stars in this dataset have medium to low temperature and are on the smaller sizes.",
+      "width": 861,
+      "widthUnit": "px",
+      "text": "To explore the hidden side of the stars, we will use a subset of the SDSS DR20 dataset, which contains various spectral data for celestial objects within our neighbor of galaxies. The sky map above shows positions and relative size of the stars in the dataset on the sky. Red represents stars with lowest temperature, and blue represents stars with highest temperature. At a glance, we can see that the majority of stars in this dataset have medium to low temperature and are on the smaller sizes.",
       "formatting": []
     },
     "caption.sky": {
@@ -129,7 +149,7 @@
       "hidden": true
     },
     "template.brightness.copy": {
-      "width": 871,
+      "width": 1077,
       "widthUnit": "px",
       "text": "When plotting temperature vs. brightness, we see that most stars are concentrated in the region of medium brightness and cooler temperature, and these stars are also small-medium in sizes. We also see that stars generally get brighter as their temperature increases. The Sun is the brightest and hottest object most of us know, yet on an astronomical scale, it is just an average star.\n\nImagine a 21°C (70°F) day. If we put in the hottest star to replace the Sun, it would cause a jump to 138°C (280°F) which would be well past water’s boiling point of 100°C (212°F). Conversely, a drop to 9°C (49°F) would feel like a brisk morning.\n\nNow imagine replacing the Sun with the brightest star in the default chart. In Earth’s current orbit, we would receive about 840 times as much light. To get back to the Sun’s level in that band, Earth would have to move about 29 times farther out, roughly to Neptune’s orbit. With the faintest star, Earth would have to move inward to about 1% of its current distance from the Sun.",
       "formatting": [],
@@ -141,9 +161,9 @@
       "boxPosition": "center"
     },
     "template.distance.copy": {
-      "width": 779,
+      "width": 1067,
       "widthUnit": "px",
-      "text": "Lastly, we can plot the star's distance from Earth along with its position on the sky, which gives us a 3D map of where the stars are located relative to Earth. We see that most of the stars lie a plane. This is because this dataset is capturing stars in the galactic disk of the Milky Way, and this plane is that disk.\n\nAnother aspect to look at is the range of distance. Even the closest star would still take 103 years to reach at the speed of light while the farthest star would take over 27 thousand years. ",
+      "text": "Lastly, we can plot the star's distance from Earth along with its position on the sky, which gives us a 3D map of where the stars are located relative to Earth. We see that most of the stars lie a plane. This is because this dataset is capturing stars in the galactic disk of the Milky Way, and this plane is that disk.\n\nAnother aspect to look at is the range of distance. Even the closest star would still take 103 years to reach at the speed of light while the farthest star would take over 27,000 years. That means for the farthest star looking at the Earth, human civilization has not started yet. If there is an alien civilization living there right now, they can't see us, and we can't see them.",
       "formatting": []
     },
     "template.brightness.bright-cool": {
@@ -238,7 +258,33 @@
     "expansion": [],
     "explore": []
   },
-  "pages": [],
+  "pages": [
+    {
+      "id": "page-conclusion",
+      "title": "Conclusion",
+      "blocks": [
+        {
+          "width": 640,
+          "widthUnit": "px",
+          "id": "block-conclusion-heading",
+          "type": "heading",
+          "text": "It Was Just a Few Hundred Pixels",
+          "formatting": [],
+          "align": "center",
+          "boxPosition": "center"
+        },
+        {
+          "width": 683,
+          "widthUnit": "px",
+          "id": "block-conclusion-text",
+          "type": "paragraph",
+          "text": "This dataset was only a very small glimpse of what the universe has to offer. In fact, in this recently released photo of the Orion Nebula, the stars explored in this dataset are just a few hundred pixels among over 3 billion pixels captured in the photo. Even this photo is only a small patch of the night sky. \n\nWith stars of all sizes, brightness, temperatures, stars that have lasted for billions of years, stars that are many thousands of light-years away, it would be incredibly scary if we are alone in all this space.",
+          "formatting": [],
+          "boxPosition": "center"
+        }
+      ]
+    }
+  ],
   "pageOrder": [
     "intro",
     "sky",
@@ -247,6 +293,7 @@
     "evolution",
     "abundances",
     "distance",
+    "page-conclusion",
     "explore"
   ],
   "hideAbundances": true
